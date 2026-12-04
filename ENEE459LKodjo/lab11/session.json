@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
   "lab": "lab11",
-  "generated": "2026-11-26T03:27:56.539705+00:00",
+  "generated": "2026-12-04T04:23:00.003745+00:00",
   "device_id": "local-workstation",
   "audio": {
     "name": "test_voice.wav",
     "source": "/home/student/ENEE459L/ENEE459LKodjo/lab11/test_voice.wav",
-    "sha256": "573f99b442b9210fc24a0001eada315cf3ecd2a37ad6db85e3158aa34c9f9286",
-    "sample_rate": 44100,
+    "sha256": "a6966d8f161e1be55af3cbea9454ca7b240906eacc95405b9761184aa3683e51",
+    "sample_rate": 16000,
     "channels": 1,
     "bit_depth": 16,
-    "seconds": 10.0,
-    "samples": 441000
+    "seconds": 14.875,
+    "samples": 238000
   },
   "conditions": {
     "power_mode": "MAXN",
@@ -21,7 +21,7 @@
     "compute_capability": "8.7"
   },
   "plan": {
-    "sample_rate": 44100,
+    "sample_rate": 16000,
     "block_ms": 10.0,
     "ring_blocks": 16,
     "window_s": 1.0,
